@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+trial_output/
+trial_output_2/
