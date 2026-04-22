@@ -2,5 +2,6 @@
 __pycache__/
 *.pyc
 output/
+output_*/
 trial_output/
 trial_output_2/
